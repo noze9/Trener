@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Арина Сабидаева - Персональный фитнес-тренер в Иркутске</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #000000; /* Черный текст */
+            background: #e8f5e8; /* Светло-зеленый фон */
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border: 2px solid #ffffff; /* Белая рамка */
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 0;
+            background: linear-gradient(45deg, #4CAF50, #66BB6A); /* Зеленый градиент */
+            color: #000000; /* Черный текст */
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border: 3px solid #ffffff; /* Белая рамка */
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin-bottom: 15px;
+            color: #000000; /* Черный текст */
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.5); /* Белая тень */
+        }
+        
+        h2 {
+            color: #000000; /* Черный текст */
+            border-bottom: 3px solid #ffffff; /* Белая линия */
+            padding-bottom: 10px;
+            margin: 30px 0 20px 0;
+        }
+        
+        h3 {
+            color: #000000; /* Черный текст */
+            margin: 20px 0 10px 0;
+        }
+        
+        .specialization {
+            background: #f1f8e9; /* Светло-зеленый фон */
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #ffffff; /* Белая акцентная линия */
+            border: 2px solid #ffffff; /* Белая рамка */
+        }
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .service-card {
+            background: #f1f8e9; /* Светло-зеленый фон */
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid #ffffff; /* Белая рамка */
+            transition: transform 0.3s ease;
+            color: #000000; /* Черный текст */
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: #4CAF50; /* Зеленый при наведении */
+            box-shadow: 0 5px 15px rgba(255,255,255,0.3); /* Белая тень */
+        }
+        
+        ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        
+        li {
+            margin: 10px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #000000; /* Черный текст */
+        }
+        
+        li:before {
+            content: "💪";
+            position: absolute;
+            left: 0;
+        }
+        
+        .achievements {
+            background: #e8f5e8; /* Светло-зеленый фон */
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 2px dashed #ffffff; /* Белая пунктирная рамка */
+        }
+        
+        .contact-info {
+            background: #c8e6c9; /* Зеленый фон */
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+            text-align: center;
+            border: 2px solid #ffffff; /* Белая рамка */
+        }
+        
+        a {
+            color: #000000; /* Черный текст */
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 1px solid #ffffff; /* Белая подчеркивающая линия */
+        }
+        
+        a:hover {
+            text-decoration: none;
+            color: #4CAF50; /* Зеленый при наведении */
+            border-bottom: 1px solid #4CAF50; /* Зеленая линия */
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .social-links a {
+            padding: 10px 20px;
+            background: #ffffff; /* Белый фон */
+            color: #000000; /* Черный текст */
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            border: 2px solid #4CAF50; /* Зеленая рамка */
+        }
+        
+        .social-links a:hover {
+            background: #4CAF50; /* Зеленый фон */
+            color: #ffffff; /* Белый текст */
+            text-decoration: none;
+            border-color: #ffffff; /* Белая рамка */
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #4CAF50; /* Зеленый фон */
+            color: #000000; /* Черный текст */
+            border-radius: 10px;
+            margin-top: 30px;
+            border: 2px solid #ffffff; /* Белая рамка */
+        }
+        
+        .price-list {
+            background: #f1f8e9; /* Светло-зеленый фон */
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 2px solid #ffffff; /* Белая рамка */
+        }
+        
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #ffffff; /* Белая разделительная линия */
+            color: #000000; /* Черный текст */
+        }
+        
+        .price-item:last-child {
+            border-bottom: none;
+        }
+        
+        .irkutsk-highlight {
+            background: #4CAF50; /* Зеленый фон */
+            color: #000000; /* Черный текст */
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 20px 0;
+            border: 3px solid #ffffff; /* Белая рамка */
+        }
+
+        .training-places {
+            background: #e8f5e8; /* Светло-зеленый фон */
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            border: 2px solid #ffffff; /* Белая рамка */
+        }
+
+        /* Убрал стили для .profile-img */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Арина Сабидаева</h1>
+            <h2>Персональный фитнес-тренер в Иркутске</h2>
+            <p style="font-size: 1.2em; margin-top: 10px; color: #000000; text-shadow: 1px 1px 2px rgba(255,255,255,0.5);">Помогаю жителям Иркутска достигать спортивных целей и менять жизнь к лучшему</p>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>Обо мне</h2>
+                <p>Сертифицированный фитнес-тренер из Иркутска с 6-летним опытом работы. Специализируюсь на персональных тренировках, коррекции веса и создании индивидуальных программ тренировок для жителей нашего города.</p>
+                
+                <div class="irkutsk-highlight">
+                    <h3>🏔️ Работаю в Иркутске и помогаю землякам!</h3>
+                    <p>Знаю особенности климата и менталитета сибиряков. Создаю программы, которые работают в условиях нашего региона.</p>
+                </div>
+                
+                <div class="specialization">
+                    <h3>Моя специализация:</h3>
+                    <ul>
+                        <li>Коррекция веса и формирование красивой фигуры</li>
+                        <li>Силовые тренировки и развитие выносливости</li>
+                        <li>Функциональный тренинг для повседневной жизни</li>
+                        <li>Йога и стретчинг для жителей мегаполиса</li>
+                        <li>Программы для занятых людей Иркутска</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="education">
+                <h2>Образование и сертификаты</h2>
+                <article>
+                    <h3>Высшее образование</h3>
+                    <p>Иркутский государственный университет, факультет физической культуры и спорта</p>
+                </article>
+                
+                <article>
+                    <h3>Профессиональные сертификаты</h3>
+                    <ul>
+                        <li>FISAF International - Fitness Professional</li>
+                        <li>ACE Certified Personal Trainer</li>
+                        <li>Functional Training Specialist</li>
+                        <li>Nutrition Coach Certification</li>
+                        <li>Сертификат "Особенности тренировок в климатических условиях Сибири"</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section id="services">
+                <h2>Мои услуги в Иркутске</h2>
+                <div class="services">
+                    <div class="service-card">
+                        <h3>Персональные тренировки</h3>
+                        <p>Индивидуальный подход к каждому клиенту с учетом целей, возможностей и особенностей организма. Работаю в спортивных залах Иркутска.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <h3>Онлайн-коучинг</h3>
+                        <p>Дистанционные тренировки для жителей Иркутска и области через видеосвязь с постоянной поддержкой</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <h3>Составление программ</h3>
+                        <p>Разработка индивидуальных программ тренировок и питания для самостоятельных занятий в условиях Иркутска</p>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Групповые занятия</h3>
+                        <p>Тренировки в мини-группах в парках Иркутска и спортивных залах города</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="achievements">
+                <h2>Достижения моих клиентов</h2>
+                <div class="achievements">
+                    <h3>Успешные кейсы иркутян:</h3>
+                    <ul>
+                        <li>Более 80 клиентов из Иркутска достигли своих целей в похудении</li>
+                        <li>40+ клиентов улучшили свои спортивные показатели</li>
+                        <li>25+ клиентов избавились от болей в спине и суставах</li>
+                        <li>10 клиентов подготовились к своим первым марафонам</li>
+                        <li>5 клиентов стали призерами городских спортивных соревнований</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="prices">
+                <h2>Стоимость услуг в Иркутске</h2>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>Разовая тренировка</span>
+                        <span>2 000 руб.</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Абонемент на 8 тренировок</span>
+                        <span>14 000 руб.</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Онлайн-коучинг (месяц)</span>
+                        <span>10 000 руб.</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Индивидуальная программа</span>
+                        <span>4 500 руб.</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Групповая тренировка</span>
+                        <span>800 руб.</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="philosophy">
+                <h2>Моя философия тренировок</h2>
+                <article>
+                    <h3>Индивидуальный подход для иркутян</h3>
+                    <p>Каждый житель Иркутска уникален, поэтому не существует универсальных программ. Я создаю тренировки, учитывая ваши:</p>
+                    <ul>
+                        <li>Цели и мотивацию</li>
+                        <li>Уровень подготовки</li>
+                        <li>Особенности здоровья</li>
+                        <li>Образ жизни и расписание</li>
+                        <li>Климатические условия Сибири</li>
+                    </ul>
+                </article>
+                
+                <article>
+                    <h3>Баланс и устойчивость</h3>
+                    <p>Я помогаю создать такой режим тренировок и питания, который станет неотъемлемой и приятной частью вашей жизни в Иркутске, а не временной мерой.</p>
+                </article>
+
+                <article>
+                    <h3>Работаю с учетом сибирского менталитета</h3>
+                    <p>Понимаю особенности питания, ритма жизни и традиций сибиряков. Создаю программы, которые действительно работают для жителей нашего региона.</p>
+                </article>
+            </section>
+        </main>
+
+        <section id="contact" class="contact-info">
+            <h2>Свяжитесь со мной в Иркутске</h2>
+            <p>Готов начать ваш путь к лучшей версии себя?</p>
+            <p>Телефон: <a href="tel:+79501234567">+7 (950) 123-45-67</a></p>
+            <p>Email: <a href="mailto:arina.sabidaeva@fitness-irk.ru">arina.sabidaeva@fitness-irk.ru</a></p>
+            
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">VKontakte</a>
+                <a href="#">WhatsApp</a>
+            </div>
+
+            <div class="training-places">
+                <h3>Места проведения тренировок:</h3>
+                <p>📍 Фитнес-центр "Сибирь" (центр Иркутска)</p>
+                <p>📍 Спортивный комплекс "Байкал"</p>
+                <p>📍 Парк Парижской Коммуны (летние тренировки)</p>
+                <p>📍 Онлайн - для любого района Иркутска</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 Арина Сабидаева - Персональный фитнес-тренер в Иркутске. Все права защищены.</p>
+            <p>Иркутск, ул. Ленина, 15 (Фитнес-центр "Сибирь")</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Работаю со всеми районами Иркутска: Свердловский, Октябрьский, Правобережный, Ленинский</p>
+        </footer>
+    </div>
+</body>
+</html>
